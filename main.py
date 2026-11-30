@@ -174,11 +174,11 @@ def view_data():
             hist_df.plot.hist(bins=range(0, 25), edgecolor='black', linewidth=1.5)
             showplt("Beverage Consumption", "Time (1hr Buckets)", "Frequency", 1)
         elif (choice == 4):
-            grouped_df = df.groupby("caffeine")       # group all beverages by caffeine dosage.
-            total_df = grouped_df["caffeine"].sum()        # select caffeine colum and take sum
-            total_df.plot.pie(autopct="%1.1f%%")        # autopct shows percentages on pie chart
-            plt.title("Caffeine Intake by Dosage (mg)")      # pie chart has no x-label/y-label. Must call plt methods manually
+            df_by_group = df["brand"].value_counts()
+            df_by_group.plot.pie(y="brand",autopct="%1.1f%%")
+            plt.title("Total Caffeine Consumption by Brand")
             plt.show()
+            
     
 def showplt(title, xlabel, ylabel, yTickMultiple):
     plt.title(title)

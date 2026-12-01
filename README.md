@@ -57,6 +57,7 @@ python -m venv .venv
 ```
 
 Activate the virtual environment using the command most appropriate for your operating system.
+
 **Linux (bash)**
 ```bash
 source .venv/bin/activate

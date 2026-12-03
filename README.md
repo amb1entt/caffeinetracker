@@ -1,6 +1,22 @@
 # Caffeine Tracker
 The CaffeineTracker CLI application is an easy way to track caffeinated beverages in a way that allows for on-demand data visualization and future analysis. 
 
+## Table of Contents
+- [Introduction](#introduction)
+- [Criteria & Constraints](#criteria--constraints)
+  - [Functional Requirements](#functional-requirements)
+  - [Constraints](#constraints)
+- [Data Visualization](#data-visualization)
+- [Getting Started](#getting-started)
+  - [Prerequisites](#prerequisites)
+  - [1. Clone the repository](#1-clone-the-repository)
+  - [2. Create a virtual environment](#2-create-a-virtual-environment)
+  - [3. Install dependencies](#3-install-dependencies)
+  - [4. Launch](#4-launch)
+  - [5. Navigation](#5-navigation)
+- [Takeaways](#takeaways)
+- [Limitations & Future Work](#limitations--future-work)
+- [Updates](#updates)
 ## Introduction
 I drink *a lot* of caffeine. I'm not addicted and I can stop at any time. As somebody who also enjoys looking at data to search for broader trends, my unhealthy desire has created an opportunity for meaningful data collection. I decided to make a functional application that tracks how much caffeine I consume and from what sources. I don't own a coffee maker, so if  "brand" and "flavor" seem more geared towards energy drinks, that's because the app was built primarily with energy drinks in mind.
 
@@ -57,6 +73,7 @@ python -m venv .venv
 ```
 
 Activate the virtual environment using the command most appropriate for your operating system.
+
 **Linux (bash)**
 ```bash
 source .venv/bin/activate
@@ -108,7 +125,7 @@ CaffeineTracker is a straightforward project formed out of the desire to practic
 6. **Built familiarity with Pandas and Matplotlib** - knowing these libraries can be useful for network automation, analyzing logs, interpreting large datasets, general research, etc.
 7. **Data preparation** - data preparation has an enormous impact on the value and contents of a chart or graph.  As somebody less familiar with data analysis and statistics, I frequently stumbled while deciding when to sum columns with shared attributes versus when to leave them separate. These foundational decisions extend to correctly identifying *which* columns will be used in a graph as it can make the difference between counting the number of beverages with the same amount of caffeine and counting the total amount of caffeine across all beverages.
 
-## Limitations & future work
+## Limitations & Future Work
 Like any program, my application has many known limitations. The following are the most significant or common limitations a user may experience while using the app.
 - **Input validation** - only foundational input validation has been implemented. I say "foundational" as this script can be broken with certain user inputs. For the sake of time and practicality, I only implemented measures against the most common invalid inputs.
 - **Custom data types** - coffee-shop or home-brewed coffee may be difficult to log using the existing CSV structure.
@@ -123,4 +140,5 @@ The following features would be nice to include in future iterations of the proj
 - **GUI** - menu navigation would be cleaner and more professional. Buttons are always a plus.
 
 ## Updates
-11/30 - Initial upload
+2026-11-30 - initial upload
+2026-12-03 - adding TOC

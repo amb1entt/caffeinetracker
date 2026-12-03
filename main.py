@@ -154,7 +154,7 @@ def view_data():
                   "1 - [Bar Chart] - flavor frequency\n"
                   "2 - [Scatter Plot] - beverage consumption by time (24 hr)\n"
                   "3 - [Histogram] - beverage consumption frequency\n"
-                  "4 - [Pie Chart] - total caffeine intake by dosage\n"
+                  "4 - [Pie Chart] - each brands share of total beverage consumption\n"
                   #"5 - [Line Chart] - caffeine consumption over 7 days\n" <- will add with more data
                   "-- ")
         
@@ -174,8 +174,8 @@ def view_data():
             hist_df.plot.hist(bins=range(0, 25), edgecolor='black', linewidth=1.5)
             showplt("Beverage Consumption", "Time (1hr Buckets)", "Frequency", 1)
         elif (choice == 4):
-            df_by_group = df["brand"].value_counts()
-            df_by_group.plot.pie(y="brand",autopct="%1.1f%%")
+            df_by_group = df["brand"].value_counts()        # selects 'brand' column and sums duplicates
+            df_by_group.plot.pie(y="brand",autopct="%1.1f%%")       # autopct="%1.1f%%" adds percentages to the pie
             plt.title("Total Caffeine Consumption by Brand")
             plt.show()
             

@@ -44,7 +44,7 @@ The 4 types of built-in charts are:
 1. **(Bar Chart) Flavor frequency** - represents the most common flavor of beverage.
 2. (**Scatter Plot) Consumption by time of day** - plots all recorded beverages by time of day.
 3. **(Histogram) Hourly consumption frequency** - displays the most common consumption times sorted into one-hour bins.
-4. **(Pie Chart) Caffeine intake by brand** - visualizes each brand's contribution to total recorded caffeine intake. 
+4. **(Pie Chart) Caffeine intake by brand** - visualizes each brand's contribution to total number of beverages consumed. 
 
 >images of charts will be added upon gathering more data
 > :)
